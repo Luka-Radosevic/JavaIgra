@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<Game>
+    <Player>Ivo</Player>
+    <Opponent>Ana</Opponent>
+    <Move>Ivo moved to position 1</Move>
+    <Move>Ana moved to position 2</Move>
+    <Move>Ivo moved to position 3</Move>
+    <Move>Ana moved to position 4</Move>
+    <Move>Ivo moved to position 4</Move>
+    <Move>Ana moved to position 6</Move>
+    <Move>Ivo moved to position 7</Move>
+    <Move>Ana moved to position 7</Move>
+    <Move>Ivo moved to position 9</Move>
+    <Move>Ana moved to position 6</Move>
+</Game>

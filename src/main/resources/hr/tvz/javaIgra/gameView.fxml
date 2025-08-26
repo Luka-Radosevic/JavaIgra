@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="1017.0" prefWidth="1408.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="hr.tvz.javaIgra.GameController">
+   <!-- Top Section: Title -->
+   <top>
+      <Label style="-fx-font-size: 24px; -fx-font-weight: bold;" text="Quacks of Quedlinburg" BorderPane.alignment="CENTER" />
+   </top>
+
+   <!-- Center Section: Game Board as an Image -->
+   <center>
+      <StackPane alignment="CENTER" prefHeight="946.0" prefWidth="1673.0">
+         <ImageView fx:id="gameBoardImage1" fitHeight="890.0" fitWidth="1423.0" layoutX="10.0" layoutY="10.0" preserveRatio="true">
+            <image>
+               <Image url="@images/table.jpg" />
+            </image>
+         </ImageView>
+         <ImageView fx:id="gameBoardImage11" fitHeight="891.0" fitWidth="1157.0" layoutX="10.0" layoutY="10.0" preserveRatio="true">
+            <image>
+               <Image url="@images/board.png" />
+            </image>
+         </ImageView>
+         <AnchorPane />
+         <AnchorPane>
+            <children>
+               <ImageView fx:id="playerToken" fitHeight="35.0" fitWidth="35.0" layoutX="661.0" layoutY="338.0">
+                  <image>
+                     <Image url="@images/greenIcon.png" />
+                  </image>
+               </ImageView>
+               <ImageView fx:id="opponentToken" fitHeight="35.0" fitWidth="35.0" layoutX="696.0" layoutY="338.0">
+                  <image>
+                     <Image url="@images/blueIcon.png" />
+                  </image>
+               </ImageView>
+            </children>
+         </AnchorPane>
+      </StackPane>
+   </center>
+
+   <!-- Bottom Section: Player Information and Actions -->
+   <bottom>
+      <VBox alignment="CENTER" spacing="10" style="-fx-padding: 20;">
+         <!-- Player Status -->
+         <HBox alignment="CENTER" spacing="20">
+            <Label fx:id="turnStatus" layoutX="50" layoutY="50" text="Player 1's Turn" />
+            <Label fx:id="playerStatus" text="Player Status" />
+            <Label fx:id="opponentStatus" text="Opponent Status" />
+            <Button fx:id="drawTokenButton" onAction="#drawToken" text="Draw Token" />
+         </HBox>
+
+         <!-- Action Buttons -->
+         <HBox alignment="CENTER" prefWidth="560.0" spacing="20">
+            <Button fx:id="saveGameButton" onAction="#saveGame" text="Save Game" />
+            <Button fx:id="loadGameButton" onAction="#loadGame" text="Load Game" />
+            <Button fx:id="replayButton" onAction="#replayGame" text="Replay" />
+            <Button fx:id="returnToMenuButton" onAction="#returnToMainMenu" text="Return to Main Menu" />
+         </HBox>
+      </VBox>
+   </bottom>
+</BorderPane>

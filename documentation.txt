@@ -1,0 +1,168 @@
+=======================================
+📌 Class: hr.tvz.javaIgra.GameController
+=======================================
+
+🔹 Fields:
+   - Label playerStatus
+   - Label opponentStatus
+   - Label turnStatus
+   - Button drawTokenButton
+   - ImageView playerToken
+   - ImageView opponentToken
+   - boolean isPlayerTurn
+   - GameController opponentController
+   - PopupManager diamondPopupManager
+   - Player player
+   - Player opponent
+   - Stage gameStage
+   - GameXMLHandler xmlHandler
+   - GameXMLLoader xmlLoader
+   - MovementManager movementManager
+   - GameLoader gameLoader
+   - GameSaver gameSaver
+   - MainMenuManager mainMenuManager
+
+🔹 Constructors:
+   - public hr.tvz.javaIgra.GameController()
+
+🔹 Methods:
+   - void initialize()
+   - GameController getOpponentController()
+   - void updateOpponentStatus()
+   - PopupManager getDiamondPopupManager()
+   - void notifyOpponentRetreat()
+   - void setOpponentController()
+   - void notifyOpponentGameOver()
+   - void lambda$updateStatus$4()
+   - void lambda$initialize$1()
+   - void applySetbackToOpponent()
+   - void lambda$initialize$2()
+   - void lambda$initialize$0()
+   - void lambda$retreatPlayer$6()
+   - void lambda$updateAfterLoad$3()
+   - void updateStatus()
+   - void disableButtons()
+   - void updateAfterLoad()
+   - void retreatPlayer()
+   - GameXMLHandler getXmlHandler()
+   - Player getOpponent()
+   - void returnToMainMenu()
+   - ImageView getPlayerToken()
+   - ImageView getOpponentToken()
+   - Label getPlayerStatus()
+   - Stage getGameStage()
+   - void updateTurnStatus()
+   - boolean isPlayerTurn()
+   - void notifyGameSaved()
+   - void notifyOpponentMove()
+   - Player getPlayer()
+   - void gameOver()
+   - void lambda$updateOpponentStatus$5()
+   - void lambda$notifyOpponentRetreat$7()
+   - void saveGame()
+   - void replayGame()
+   - void endTurn()
+   - void startTurn()
+   - void drawToken()
+   - void loadGame()
+
+
+=======================================
+📌 Class: hr.tvz.javaIgra.GameState
+=======================================
+
+🔹 Fields:
+   - long serialVersionUID
+   - int playerPosition
+   - int opponentPosition
+   - int playerDiamonds
+   - int opponentDiamonds
+
+🔹 Constructors:
+   - public hr.tvz.javaIgra.GameState(int,int,int,int)
+
+🔹 Methods:
+   - int getOpponentPosition()
+   - int getOpponentDiamonds()
+   - int getPlayerDiamonds()
+   - int getPlayerPosition()
+
+
+=======================================
+📌 Class: hr.tvz.javaIgra.Player
+=======================================
+
+🔹 Fields:
+   - String name
+   - int position
+   - int diamonds
+
+🔹 Constructors:
+   - public hr.tvz.javaIgra.Player(java.lang.String)
+
+🔹 Methods:
+   - int getPosition()
+   - String getName()
+   - void advance()
+   - void setPosition()
+   - void setDiamonds()
+   - int getDiamonds()
+   - void useDiamond()
+   - void retreat()
+
+
+=======================================
+📌 Class: hr.tvz.javaIgra.Board
+=======================================
+
+🔹 Fields:
+   - Map player1Positions
+   - Map player2Positions
+   - Set diamondFields
+   - Map setbackFields
+
+🔹 Constructors:
+   - public hr.tvz.javaIgra.Board()
+
+🔹 Methods:
+   - double[] getPosition()
+   - boolean isDiamondField()
+   - boolean isSetbackField()
+   - int getSetbackValue()
+
+
+=======================================
+📌 Class: hr.tvz.javaIgra.MainMenuController
+=======================================
+
+🔹 Fields:
+   - Button joinGameButton
+
+🔹 Constructors:
+   - public hr.tvz.javaIgra.MainMenuController()
+
+🔹 Methods:
+   - void lambda$showInstructions$2()
+   - void showInstructions()
+   - Stage lambda$startGame$1()
+   - void showErrorAlert()
+   - void lambda$joinGame$0()
+   - void joinGame()
+   - void startGame()
+   - void quitGame()
+
+
+=======================================
+📌 Class: hr.tvz.javaIgra.GameApplication
+=======================================
+
+🔹 Fields:
+
+🔹 Constructors:
+   - public hr.tvz.javaIgra.GameApplication()
+
+🔹 Methods:
+   - void main()
+   - void start()
+
+
